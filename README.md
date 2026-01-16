@@ -2,7 +2,7 @@
 
 Digital Art & Illustration Portfolio
 
-🎨 **[View Live Site](https://inktothesoul.portfolio](https://its-portfolio-ten.vercel.app/)** *(update with your actual URL)*
+🎨 **[View Live Site](https://its-portfolio-ten.vercel.app/)** *(update with your actual URL)*
 
 ---
 
